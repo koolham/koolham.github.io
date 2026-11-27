@@ -94,6 +94,37 @@
       .bedrock-card a {
         color: #166534;
       }
+      .bedrock-card h3 {
+        color: #1f2937;
+        margin: 1.5rem 0 0.5rem;
+      }
+      .bedrock-card code {
+        overflow-wrap: anywhere;
+      }
+      .bedrock-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.5rem;
+        padding: 0;
+        list-style: none;
+      }
+      .bedrock-card details {
+        border-top: 1px solid #dceade;
+        padding: 1rem 0;
+      }
+      .bedrock-card summary {
+        color: #166534;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .bedrock-card details p:last-child {
+        margin-bottom: 0;
+      }
+      .bedrock-note {
+        background: #f0f8f0;
+        border-left: 4px solid #4d8c59;
+        padding: 0.75rem 1rem;
+      }
       @media (max-width: 600px) {
         .bedrock-hero {
           flex-direction: column;
@@ -130,6 +161,10 @@
             server without a phone app.
           </p>
           <p><strong>macOS 13 or later · Apple silicon</strong></p>
+          <ul class="bedrock-nav">
+            <li><a href="#setup">Setup guide</a></li>
+            <li><a href="#faq">FAQ &amp; troubleshooting</a></li>
+          </ul>
         </div>
       </section>
 
@@ -143,15 +178,167 @@
         </ul>
       </section>
 
-      <section class="bedrock-card">
-        <h2>Getting started</h2>
+      <section class="bedrock-card" id="setup">
+        <h2>Setup guide</h2>
+        <h3>1. Prepare your server and network</h3>
+        <p>
+          Start your Bedrock server, or install and configure
+          <a href="https://geysermc.org/">Geyser</a> (or a compatible
+          Bedrock proxy) for your Java server. BedrockParty does not host
+          Minecraft itself. Note the Bedrock-facing UDP port: it is often
+          <code>19132</code>, but your setup may use a different port.
+        </p>
+        <p>
+          Connect the Mac running BedrockParty and your Bedrock device to the
+          same local network. The device must also be able to reach the
+          destination server's Bedrock UDP port. Guest Wi-Fi or client
+          isolation can prevent devices from communicating.
+        </p>
+        <h3>2. Install and open BedrockParty</h3>
+        <p>
+          Open the disk image and drag BedrockParty to Applications, or move
+          the unzipped app there. Launch it and select its menu-bar icon.
+          On first launch, Settings opens so you can add a server profile.
+        </p>
+        <h3>3. Add a server profile</h3>
         <ol>
-          <li>Run your Bedrock server, or set up Geyser for your Java server.</li>
-          <li>Open BedrockParty and add a profile with the server address and Bedrock UDP port.</li>
-          <li>Make sure the server is reachable from your players' devices, then start the bridge.</li>
-          <li>On your Bedrock device, choose the server from the LAN Games list.</li>
+          <li>
+            In Settings, choose <strong>Add</strong> to enter details manually,
+            or use <strong>Find Servers</strong>, select <strong>Scan</strong>,
+            and add a result. Check discovered details before using them.
+          </li>
+          <li>
+            Enter a <strong>Profile name</strong> and select the server type.
+            For a Java server, choose the Geyser option; the type label does
+            not install or configure Geyser.
+          </li>
+          <li>
+            Set <strong>Server address</strong> and <strong>Port</strong>.
+            Use <code>127.0.0.1</code> for a service published on this Mac,
+            or the server's address if it runs elsewhere. Enter the
+            Bedrock-facing UDP port, not the Java server's TCP port.
+          </li>
+          <li>
+            Choose the <strong>Name in LAN Games</strong>. Leave
+            <strong>Send players to</strong> blank when the server is reachable
+            through this Mac on that port. If the server is on another machine,
+            enter its LAN address there.
+          </li>
+          <li>
+            Select <strong>Start Bridge</strong>, or
+            <strong>Apply &amp; Restart</strong> if the bridge is already
+            running. Settings are saved as you edit; apply them to use the
+            selected profile.
+          </li>
         </ol>
-        <p>Server discovery depends on network responses, so some servers may need to be entered manually.</p>
+        <p class="bedrock-note">
+          The entered port is also the port sent to players. For a container,
+          publish its Bedrock UDP port to the Mac and use the published host
+          port. For example, a mapping from host UDP <code>19133</code> to
+          container UDP <code>19132</code> uses <code>19133</code> in the
+          profile. A loopback-only binding cannot be reached by consoles.
+        </p>
+        <h3>4. Join from Minecraft</h3>
+        <p>
+          With the bridge running, open Minecraft on the Bedrock device and
+          look for the configured name under LAN Games. Select it to join.
+          BedrockParty briefly connects the player to a temporary world and
+          then transfers them to the destination server.
+        </p>
+        <h3>5. Optional: start at login</h3>
+        <p>
+          Turn on <strong>Start at Login</strong> from the menu. A signed
+          app is required. If it is outside an Applications folder,
+          BedrockParty offers to copy and relaunch it there before enabling
+          the login item.
+        </p>
+      </section>
+
+      <section class="bedrock-card" id="faq">
+        <h2>FAQ &amp; troubleshooting</h2>
+        <details>
+          <summary>How does BedrockParty work? Does it host or proxy my world?</summary>
+          <p>
+            BedrockParty advertises a NetherNet LAN game and transfers the
+            player to the server after a brief temporary world. It does not
+            host the destination world or relay ongoing gameplay traffic.
+            The destination server handles its own accounts and authentication.
+          </p>
+        </details>
+        <details>
+          <summary>Why don't I see my server in LAN Games?</summary>
+          <p>
+            Check that the bridge is running, both devices are on the same
+            LAN, and local network access and firewall rules permit traffic.
+            BedrockParty uses UDP <code>7551</code> for discovery and
+            UDP <code>50000</code> for ICE. Another bridge using those ports
+            can prevent it from starting. Open <strong>Show Bridge Log</strong>
+            from the menu to check for errors.
+          </p>
+        </details>
+        <details>
+          <summary>I see the server, but joining or transferring fails. What should I check?</summary>
+          <p>
+            Confirm the destination is running and accepting Bedrock connections,
+            and that the Bedrock UDP port in the profile is reachable from the
+            console or phone. For a remote server, set
+            <strong>Send players to</strong> to its LAN address. For a
+            container, verify the host UDP port is published on an interface
+            accessible to the LAN, not just loopback. Apply changes and retry.
+          </p>
+        </details>
+        <details>
+          <summary>Why doesn't Find Servers show my server?</summary>
+          <p>
+            The LAN scan checks IPv4 addresses on the Mac's Wi-Fi and Ethernet
+            networks and localhost on UDP ports <code>19132</code> and
+            <code>19133</code>. Servers on other ports, and servers or proxies
+            that do not answer Bedrock pings, can be missed. Add those
+            profiles manually.
+          </p>
+        </details>
+        <details>
+          <summary>Can I use OrbStack or Docker?</summary>
+          <p>
+            Yes, when the Bedrock-facing UDP port is published and reachable
+            from the client. Find Servers can also inspect running containers
+            through a local Docker-compatible CLI, including OrbStack. Container
+            matches are suggestions, not verified Minecraft servers. Use
+            <strong>Show all running containers</strong> if yours isn't
+            identified, and check its address and published host port.
+          </p>
+        </details>
+        <details>
+          <summary>What does a failed Test Server check mean?</summary>
+          <p>
+            Test Server sends a Bedrock UDP ping. A missing response does not
+            necessarily mean players cannot connect: some servers or proxies
+            do not reply to these pings. Check the address and port and try
+            joining. An ordinary network <code>ping</code> uses ICMP, so a
+            successful ICMP ping does not confirm the Bedrock UDP service.
+          </p>
+        </details>
+        <details>
+          <summary>What if I get an authentication or online-mode error?</summary>
+          <p>
+            Authentication is handled by the destination server, Geyser, and
+            any proxies in front of it. Check their authentication configuration
+            and logs. If the same account was just used on another device,
+            disconnect it cleanly and retry; other authentication errors may
+            have different causes.
+          </p>
+        </details>
+        <details>
+          <summary>Where are the logs, and what should I share for support?</summary>
+          <p>
+            Choose <strong>Show Bridge Log</strong> from the menu, or find the
+            log at <code>~/Library/Logs/BedrockParty/bridge.log</code>.
+            Include the app and bridge versions from About, the time of the
+            attempt, device type, and relevant error messages when contacting
+            support. Review logs and remove any sensitive information before
+            sharing them.
+          </p>
+        </details>
       </section>
 
       <section class="bedrock-card">
