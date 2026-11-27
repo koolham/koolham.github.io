@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BedrockParty - Landex Development</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="canonical" href="https://www.landex.dev/bedrockparty.html" />
+    <meta
+      name="description"
+      content="BedrockParty is a macOS menu-bar app that helps Minecraft Bedrock players find a local Bedrock or Java server running Geyser."
+    />
+    <meta name="author" content="Ian Lander" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BedrockParty - Landex Development" />
+    <meta
+      property="og:description"
+      content="Make your Minecraft server discoverable to Bedrock players on your local network."
+    />
+    <meta property="og:url" content="https://www.landex.dev/bedrockparty.html" />
+    <meta property="og:image" content="https://www.landex.dev/images/bedrockparty_icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "BedrockParty",
+        "operatingSystem": "macOS 13 or later (Apple silicon)",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "A menu-bar app that helps Minecraft Bedrock players discover a local server.",
+        "author": {
+          "@type": "Organization",
+          "name": "Landex Development",
+          "url": "https://www.landex.dev/"
+        }
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFX8SGC0R9"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WFX8SGC0R9");
+    </script>
+    <style>
+      .bedrock-page {
+        background: radial-gradient(circle at top, #e5f4e5 0%, #f8fafc 38%, #e2e8f0 100%);
+      }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: #166534;
+        text-decoration: none;
+      }
+      .back-link:hover {
+        text-decoration: underline;
+      }
+      .bedrock-hero,
+      .bedrock-card {
+        background: #fff;
+        border: 1px solid #dceade;
+        border-radius: 12px;
+        box-shadow: 0 10px 22px rgba(15, 42, 68, 0.12);
+        padding: 2rem;
+        margin-bottom: 2rem;
+      }
+      .bedrock-hero {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+      }
+      .bedrock-logo {
+        width: 180px;
+        height: 180px;
+        flex-shrink: 0;
+        border-radius: 16px;
+      }
+      .bedrock-hero h1 {
+        color: #166534;
+        font-size: 2.4rem;
+        line-height: 1.2;
+      }
+      .bedrock-card h2 {
+        color: #166534;
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin: 0 0 0.8rem;
+      }
+      .bedrock-card li {
+        margin-bottom: 0.5rem;
+      }
+      .bedrock-card a {
+        color: #166534;
+      }
+      @media (max-width: 600px) {
+        .bedrock-hero {
+          flex-direction: column;
+          text-align: center;
+        }
+        .bedrock-logo {
+          width: 120px;
+          height: 120px;
+        }
+        .bedrock-hero h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="bedrock-page">
+    <header>
+      <div class="header-inner">
+        <div class="header-flex">
+          <img src="header-banner.png" alt="Landex Development Logo" class="site-logo" />
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <a class="back-link" href="index.html">&larr; Back to Landex Development</a>
+      <section class="bedrock-hero">
+        <img src="images/bedrockparty_icon.png" alt="BedrockParty app icon" class="bedrock-logo" />
+        <div>
+          <h1>BedrockParty</h1>
+          <p>
+            Bring your Minecraft server to the LAN Games list. BedrockParty is
+            a macOS menu-bar app that helps Bedrock players find and join your
+            server without a phone app.
+          </p>
+          <p><strong>macOS 13 or later · Apple silicon</strong></p>
+        </div>
+      </section>
+
+      <section class="bedrock-card">
+        <h2>What it does</h2>
+        <ul>
+          <li>Advertises your server on the local network for Bedrock clients, including Xbox and iPhone.</li>
+          <li>Supports profiles for a Bedrock server or a Java server with Geyser.</li>
+          <li>Lets you save server profiles, search for nearby servers and containers, and view the bridge log.</li>
+          <li>Runs from the menu bar, with an optional Start at Login setting.</li>
+        </ul>
+      </section>
+
+      <section class="bedrock-card">
+        <h2>Getting started</h2>
+        <ol>
+          <li>Run your Bedrock server, or set up Geyser for your Java server.</li>
+          <li>Open BedrockParty and add a profile with the server address and Bedrock UDP port.</li>
+          <li>Make sure the server is reachable from your players' devices, then start the bridge.</li>
+          <li>On your Bedrock device, choose the server from the LAN Games list.</li>
+        </ol>
+        <p>Server discovery depends on network responses, so some servers may need to be entered manually.</p>
+      </section>
+
+      <section class="bedrock-card">
+        <h2>Questions or support</h2>
+        <p>Visit <a href="support.html">Landex Development support</a> for help with BedrockParty.</p>
+      </section>
+    </main>
+    <footer class="footer">
+      © 2026 Landex Development ·
+      <a href="privacy_policy.html">Privacy Policy</a> ·
+      <a href="support.html">Support</a>
+    </footer>
+  </body>
+</html>
