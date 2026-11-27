@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://www.landex.dev/support.html" />
     <meta
       name="description"
-      content="Support for Bible Blast, Virtual Hamster, and Chronicles of Faith. Get help with gameplay issues, bugs, install problems, and contact Landex Development."
+      content="Support for BedrockParty, Bible Blast, Virtual Hamster, and Chronicles of Faith. Get help with bugs, connection issues, install problems, and contact Landex Development."
     />
     <meta name="author" content="Ian Lander" />
     <!-- Google tag (gtag.js) -->
@@ -57,8 +57,9 @@
             <p>
               If you need help with <strong>Bible Blast</strong> or
               <strong>Virtual Hamster</strong> or
-              <strong>Chronicles of Faith</strong>, use this page as your main
-              support contact point.
+              <strong>Chronicles of Faith</strong> or
+              <strong>BedrockParty</strong>, use this page as your main support
+              contact point.
             </p>
             <p>
               <strong>Email:</strong>
@@ -68,7 +69,7 @@
               >
             </p>
             <p>
-              For the fastest response, include the game name, your device
+              For the fastest response, include the game or app name, your device
               model, operating system version, a short description of the
               problem, and any steps that reproduce it.
             </p>
@@ -82,7 +83,7 @@
           <aside class="support-hero-panel">
             <h4>Quick Start</h4>
             <ul class="support-quick-list">
-              <li>Choose game and issue type in the form.</li>
+              <li>Choose the game or app and issue type in the form.</li>
               <li>Describe what happened and expected behavior.</li>
               <li>Add platform and version details before sending.</li>
             </ul>
@@ -129,12 +130,13 @@
               />
             </label>
             <label>
-              Game
+              Game or App
               <select name="game" required>
-                <option value="">Select a game</option>
+                <option value="">Select a game or app</option>
                 <option value="Bible Blast">Bible Blast</option>
                 <option value="Virtual Hamster">Virtual Hamster</option>
                 <option value="Chronicles of Faith">Chronicles of Faith</option>
+                <option value="BedrockParty">BedrockParty</option>
                 <option value="Landex Development Website">Website</option>
                 <option value="Other">Other</option>
               </select>
@@ -144,6 +146,7 @@
               <select name="issueType" required>
                 <option value="">Select an issue type</option>
                 <option value="Bug Reports">Bug Reports</option>
+                <option value="Connection Or Server Problems">Connection Or Server Problems</option>
                 <option value="Gameplay Questions">Gameplay Questions</option>
                 <option value="Download Or Install Problems">
                   Download Or Install Problems
@@ -265,6 +268,17 @@
             </p>
           </div>
           <div class="support-card">
+            <h4>BedrockParty</h4>
+            <p>
+              Include your Mac model and macOS version, app and bridge
+              versions from About, the client device, server type, and the
+              time and error message from the attempt. The bridge log is in
+              <code>~/Library/Logs/BedrockParty/bridge.log</code>; remove
+              sensitive information before sharing excerpts in the form.
+              See the <a href="bedrockparty.html#faq">FAQ</a> for troubleshooting.
+            </p>
+          </div>
+          <div class="support-card">
             <h4>Store And Device Details</h4>
             <p>
               Include whether you are on iPhone, iPad, Android, or macOS, plus
@@ -371,7 +385,7 @@
           "I need help with the following issue:",
           "",
           "Reply Email: " + emailAddress,
-          "Game: " + game,
+          "Game or App: " + game,
           "Issue Type: " + issueType,
           "Platform: " + platform,
           "App Version: " + appVersion,
@@ -416,6 +430,8 @@
           "virtual hamster": "Virtual Hamster",
           "chronicles of faith": "Chronicles of Faith",
           "chroncicles of faith": "Chronicles of Faith",
+          bedrockparty: "BedrockParty",
+          "bedrock party": "BedrockParty",
           website: "Landex Development Website",
           "landex development website": "Landex Development Website",
           other: "Other",
