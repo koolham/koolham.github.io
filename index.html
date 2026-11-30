@@ -3,37 +3,81 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Landex Development</title>
+    <title>Ian Lander | Flutter &amp; Flame Game Developer - Landex</title>
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="canonical" href="https://www.landex.dev/" />
     <meta
       name="description"
-      content="Landex Development — Ian Lander, independent Flutter game developer. Creator of Bible Blast, Virtual Hamster, and Chronicles of Faith, cross-platform games for iOS, Android, and macOS."
+      content="Ian Lander is an independent Flutter and Flame developer at Landex Development. Explore Bible Blast, Virtual Hamster, BedrockParty, and upcoming Chronicles of Faith."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Landex Development" />
+    <meta
+      property="og:title"
+      content="Ian Lander | Flutter &amp; Flame Game Developer - Landex"
+    />
     <meta
       property="og:description"
-      content="Ian Lander, independent Flutter game developer. Creator of Bible Blast, Virtual Hamster, and Chronicles of Faith, cross-platform games for iOS, Android, and macOS."
+      content="Ian Lander is an independent Flutter and Flame developer at Landex Development. Explore Bible Blast, Virtual Hamster, BedrockParty, and upcoming Chronicles of Faith."
     />
     <meta property="og:url" content="https://www.landex.dev/" />
     <meta
       property="og:image"
-      content="https://www.landex.dev/images/bible_blast_logo.png"
+      content="https://www.landex.dev/header-banner.png"
     />
+    <meta
+      property="og:image:alt"
+      content="Landex Development logo"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ian Lander | Flutter &amp; Flame Game Developer - Landex"
+    />
+    <meta
+      name="twitter:description"
+      content="Ian Lander is an independent Flutter and Flame developer at Landex Development. Explore Bible Blast, Virtual Hamster, BedrockParty, and upcoming Chronicles of Faith."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.landex.dev/header-banner.png"
+    />
+    <meta name="twitter:image:alt" content="Landex Development logo" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Landex Development",
-        "url": "https://www.landex.dev/",
-        "author": {
-          "@type": "Person",
-          "name": "Ian Lander",
-          "url": "https://github.com/koolham"
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.landex.dev/#website",
+            "name": "Landex Development",
+            "url": "https://www.landex.dev/",
+            "publisher": {
+              "@id": "https://www.landex.dev/#organization"
+            },
+            "author": {
+              "@id": "https://www.landex.dev/#ian-lander"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.landex.dev/#organization",
+            "name": "Landex Development",
+            "url": "https://www.landex.dev/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.landex.dev/#ian-lander",
+            "name": "Ian Lander",
+            "url": "https://www.landex.dev/",
+            "jobTitle": "Independent Flutter and Flame game developer",
+            "sameAs": ["https://github.com/koolham"],
+            "worksFor": {
+              "@id": "https://www.landex.dev/#organization"
+            }
+          }
+        ]
       }
     </script>
     <!-- Google tag (gtag.js) -->
@@ -64,7 +108,7 @@
       </div>
     </header>
 
-    <div class="container">
+    <main class="container">
       <div class="bio">
         <div class="links">
           <a href="https://github.com/koolham" target="_blank"
@@ -73,21 +117,17 @@
           <a href="support.html">Support</a>
           <a href="privacy_policy.html">Privacy Policy</a>
         </div>
-        <h3>About Me</h3>
+        <h1>Ian Lander</h1>
         <p>
-          <strong>Ian Lander</strong> (<a
-            href="https://github.com/koolham"
-            target="_blank"
-            >@koolham</a
-          >)<br />
-          Founder, Landex Development
+          <strong>Independent Flutter &amp; Flame Game Developer</strong><br />
+          Founder, Landex Development ·
+          <a href="https://github.com/koolham" target="_blank">@koolham</a>
         </p>
         <p>
-          I am an independent software developer and founder of Landex
-          Development, focused on cross-platform game development with Flutter
-          and Flame. I've shipped two complete games from concept to store-ready
-          — both targeting iOS, Android, and macOS — and enjoy incorporating AI
-          tooling, pixel art, and thoughtful game design into every project.
+          I build cross-platform games with Flutter and Flame. Two released
+          titles are available on iOS and macOS, with Android releases coming
+          soon. I also work with AI tooling, pixel art, and thoughtful game
+          design.
         </p>
         <ul>
           <li>
@@ -131,7 +171,7 @@
       </div>
 
       <section class="games">
-        <h3>My Games</h3>
+        <h2>My Games</h2>
         <a
           href="bible_blast.html"
           style="text-decoration: none; color: inherit"
@@ -143,7 +183,7 @@
               class="game-image"
             />
             <div class="game-info">
-              <strong style="color: #1e3a8a">Bible Blast</strong>
+              <h3 style="color: #1e3a8a">Bible Blast</h3>
               <p>
                 A fast-paced scripture challenge game built with Flutter and
                 Flame. Features dynamic Bible verse puzzles, persistent scoring,
@@ -164,9 +204,10 @@
               class="game-image"
             />
             <div class="game-info">
+              <h3 style="color: #5a3f1b">Virtual Hamster</h3>
               <img
                 src="images/virtual_hamster_header.png"
-                alt="Virtual Hamster title banner"
+                alt=""
                 class="game-feature-banner"
                 loading="lazy"
                 decoding="async"
@@ -174,9 +215,10 @@
               <p>
                 A cozy virtual pet game built with Flutter and Flame. Care for
                 adorable hamsters in a pixel-art cage—feed, water, exercise, and
-                clean up after them. Features freemium in-app purchase,
-                persistent game state, and procedurally-rendered retro pixel art
-                with zero image files.
+                clean up after them. Available on iOS and macOS with a free
+                version and optional one-time purchase to unlock the full game.
+                Features persistent game state and procedurally rendered retro
+                pixel art with zero image files.
               </p>
             </div>
           </div>
@@ -192,12 +234,12 @@
               class="game-image"
             />
             <div class="game-info">
-              <strong style="color: #5a3f1b">Chronicles of Faith</strong>
+              <h3 style="color: #5a3f1b">Chronicles of Faith</h3>
               <p>
                 A story-rich biblical RPG adventure built with Flutter and
                 Flame. Explore chapter-based overworld maps, manage your party,
                 and battle through scripture-inspired encounters with
-                data-driven progression.
+                data-driven progression. Currently in development.
               </p>
             </div>
           </div>
@@ -205,7 +247,7 @@
       </section>
 
       <section class="games">
-        <h3>My Apps</h3>
+        <h2>My Apps</h2>
         <a
           href="bedrockparty.html"
           style="text-decoration: none; color: inherit"
@@ -217,7 +259,7 @@
               class="game-image"
             />
             <div class="game-info">
-              <strong style="color: #1e3a8a">BedrockParty</strong>
+              <h3 style="color: #1e3a8a">BedrockParty</h3>
               <p>
                 A macOS menu-bar app that helps Minecraft Bedrock players find
                 and join a local Bedrock server or a Java server running Geyser.
@@ -230,7 +272,7 @@
       </section>
 
       <section class="tech-section">
-        <h3>Technology</h3>
+        <h2>Technology</h2>
         <div class="tech-grid">
           <div class="tech-card">
             <div class="tech-name">Flutter</div>
@@ -299,7 +341,7 @@
           class="tech-logo"
         />
       </div>
-    </div>
+    </main>
 
     <footer class="footer">
       © 2026 Landex Development ·

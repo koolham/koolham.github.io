@@ -3,20 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Virtual Hamster – Landex Development</title>
+    <title>Virtual Hamster: Cozy Pixel-Art Pet Game | Landex</title>
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="canonical" href="https://www.landex.dev/virtual_hamster.html" />
     <meta
       name="description"
-      content="Virtual Hamster is a cozy virtual pet game built with Flutter and Flame. Care for adorable pixel-art hamsters — feed, water, exercise, and clean up. Freemium with in-app purchase. Available on iOS, Android, and macOS."
+      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play. Android coming soon."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Virtual Hamster – Landex Development" />
+    <meta
+      property="og:title"
+      content="Virtual Hamster: Cozy Pixel-Art Pet Game | Landex"
+    />
     <meta
       property="og:description"
-      content="A cozy virtual pet game. Care for adorable pixel-art hamsters — feed, water, exercise, and clean up. Freemium with in-app purchase for iOS, Android, and macOS."
+      content="Care for procedural pixel-art hamsters in Virtual Hamster, a free-to-start pet game for iOS and macOS. A one-time purchase unlocks full play."
     />
     <meta
       property="og:url"
@@ -26,24 +29,43 @@
       property="og:image"
       content="https://www.landex.dev/images/virtual_hamster_logo.png"
     />
+    <meta property="og:image:alt" content="Virtual Hamster game logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Virtual Hamster: Cozy Pixel-Art Pet Game | Landex"
+    />
+    <meta
+      name="twitter:description"
+      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play. Android coming soon."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.landex.dev/images/virtual_hamster_logo.png"
+    />
+    <meta name="twitter:image:alt" content="Virtual Hamster game logo" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Virtual Hamster",
-        "operatingSystem": "iOS, Android, macOS",
+        "operatingSystem": "iOS, macOS",
         "applicationCategory": "GameApplication",
         "description": "A cozy virtual pet game built with Flutter and Flame. Care for adorable pixel-art hamsters with real-time stats, procedural graphics, and freemium in-app purchase.",
         "offers": {
           "@type": "Offer",
           "price": "0",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "description": "Free to download; an optional one-time in-app purchase unlocks the full version."
         },
         "author": {
           "@type": "Organization",
           "name": "Landex Development",
           "url": "https://www.landex.dev/"
-        }
+        },
+        "sameAs": [
+          "https://apps.apple.com/us/app/virtualhamster/id6759629384"
+        ]
       }
     </script>
     <!-- Google tag (gtag.js) -->
@@ -118,15 +140,11 @@
         flex-shrink: 0;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
       }
-      .game-hero-title-banner {
-        width: 100%;
-        max-width: 520px;
-        height: auto;
-        margin: 0 0 0.75rem 0;
-        border-radius: 10px;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-        border: 1px solid #e9d5ff;
-        display: block;
+      .game-hero-text h1 {
+        margin: 0 0 0.4rem 0;
+        font-size: 1.9rem;
+        color: #5a3f1b;
+        font-weight: 700;
       }
       .game-hero-text .tagline {
         color: #475569;
@@ -366,11 +384,6 @@
           width: 120px;
           height: 120px;
         }
-        .game-hero-title-banner {
-          max-width: 100%;
-          margin-left: auto;
-          margin-right: auto;
-        }
       }
     </style>
   </head>
@@ -387,7 +400,7 @@
       </div>
     </header>
 
-    <div class="container">
+    <main class="container">
       <a href="index.html" class="back-link">← Back to Portfolio</a>
 
       <div class="game-hero">
@@ -400,13 +413,7 @@
           class="game-hero-logo"
         />
         <div class="game-hero-text">
-          <img
-            src="images/virtual_hamster_header.png"
-            alt="Virtual Hamster title banner"
-            class="game-hero-title-banner"
-            loading="lazy"
-            decoding="async"
-          />
+          <h1>Virtual Hamster</h1>
           <p class="tagline">
             A cozy virtual pet game — care for adorable pixel-art hamsters
           </p>
@@ -444,15 +451,13 @@
                 src="images/macos-logo.png"
                 alt="Download on the Mac App Store"
             /></a>
-            <a href="#" class="store-btn placeholder"
-              >🤖 Google Play — Coming Soon</a
-            >
+            <span class="store-btn placeholder">Android release coming soon</span>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>How to Play</h3>
+        <h2>How to Play</h2>
         <ul class="steps">
           <li class="step">
             <div class="step-number">1</div>
@@ -493,7 +498,7 @@
       </div>
 
       <div class="card">
-        <h3>Screenshots</h3>
+        <h2>Screenshots</h2>
         <p style="color: #6b7280; font-size: 0.9rem; margin: 0 0 1rem 0">
           <em>Screenshots from macOS version</em>
         </p>
@@ -543,7 +548,7 @@
       </div>
 
       <div class="card">
-        <h3>Gameplay Features</h3>
+        <h2>Gameplay Features</h2>
         <ul>
           <li>
             <strong>Free vs Full Version</strong> — Free includes one hamster
@@ -587,7 +592,7 @@
       </div>
 
       <div class="card">
-        <h3>Highlights</h3>
+        <h2>Highlights</h2>
         <ul>
           <li>
             <strong>Cozy Gameplay</strong> — No time limits, no combat, no
@@ -599,7 +604,7 @@
           </li>
           <li>
             <strong>Landscape Orientation</strong> — Optimized for landscape
-            play on all platforms (iOS, Android, macOS)
+            play on iOS and macOS; Android release coming soon
           </li>
           <li>
             <strong>Offline Play</strong> — Plays offline after purchase
@@ -611,7 +616,7 @@
           </li>
         </ul>
       </div>
-    </div>
+    </main>
 
     <footer class="footer">
       © 2026 Landex Development ·

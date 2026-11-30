@@ -80,13 +80,21 @@ h2 {
   margin-bottom: 2rem;
 }
 
-.bio h3 {
+.bio h1,
+.bio h2 {
   margin-top: 0;
   margin-bottom: 0.7rem;
-  font-size: 1.35rem;
   color: #1e3a8a;
   font-weight: 600;
   letter-spacing: 0.5px;
+}
+
+.bio h1 {
+  font-size: 1.6rem;
+}
+
+.bio h2 {
+  font-size: 1.35rem;
 }
 
 .bio ul {
@@ -256,6 +264,25 @@ footer a:hover {
   transform: translateY(-2px);
 }
 
+.game-info h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.games h2 {
+  margin: 0 0 1rem;
+  color: #1e3a8a;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.card h2 {
+  margin: 0 0 0.8rem;
+  color: #0f2a44;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
 .game-item:nth-child(2) {
   background: linear-gradient(120deg, #fdf6e3 60%, #fceabb 100%);
 }
@@ -354,10 +381,11 @@ footer a:hover {
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
 }
 
-.tech-section h3 {
+.tech-section h2 {
   font-size: 1.2rem;
   margin-bottom: 1rem;
   color: #0f2a44;
+  font-weight: 600;
 }
 
 .tech-grid {
@@ -494,7 +522,7 @@ footer a:hover {
   border-radius: 10px;
 }
 
-.support-preview h4 {
+.support-preview h3 {
   margin: 0 0 0.75rem 0;
   color: #0f2a44;
 }
@@ -524,7 +552,7 @@ footer a:hover {
   padding: 1rem;
 }
 
-.support-card h4 {
+.support-card h3 {
   margin: 0 0 0.4rem 0;
   color: #0f2a44;
   font-size: 1rem;
@@ -592,7 +620,7 @@ footer a:hover {
   align-self: flex-start;
 }
 
-.support-hero-panel h4 {
+.support-hero-panel h2 {
   margin: 0 0 0.5rem 0;
   color: #115e59;
   font-size: 1rem;
@@ -608,9 +636,9 @@ footer a:hover {
   margin-bottom: 0.4rem;
 }
 
-.support-page .bio h3,
-.support-page .games h3,
-.support-page .tech-section h3 {
+.support-page .bio h1,
+.support-page .games h2,
+.support-page .tech-section h2 {
   color: #115e59;
 }
 
@@ -633,8 +661,8 @@ footer a:hover {
 }
 
 .support-page .support-form label,
-.support-page .support-preview h4,
-.support-page .support-card h4 {
+.support-page .support-preview h3,
+.support-page .support-card h3 {
   color: #0f766e;
 }
 

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chronicles of Faith - Landex Development</title>
+    <title>Chronicles of Faith | Biblical RPG in Development | Landex</title>
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="stylesheet" href="styles.css" />
     <link
@@ -12,17 +12,17 @@
     />
     <meta
       name="description"
-      content="Chronicles of Faith is a biblical RPG adventure built with Flutter and Flame. Explore story-driven chapters, guide a party of heroes, and battle through scripture-inspired encounters on iOS, Android, and macOS."
+      content="Chronicles of Faith is an upcoming biblical RPG with story chapters, party progression, exploration, and tactical battles. In development for iOS, Android, and macOS."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Chronicles of Faith - Landex Development"
+      content="Chronicles of Faith | Biblical RPG in Development | Landex"
     />
     <meta
       property="og:description"
-      content="A biblical RPG adventure with chapter-based exploration, party management, and tactical battles."
+      content="An upcoming biblical RPG with chapter-based exploration, party progression, and tactical battles. Currently in development."
     />
     <meta
       property="og:url"
@@ -32,19 +32,28 @@
       property="og:image"
       content="https://www.landex.dev/images/chronicles_of_faith_logo.png"
     />
+    <meta property="og:image:alt" content="Chronicles of Faith game preview" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Chronicles of Faith | Biblical RPG in Development | Landex"
+    />
+    <meta
+      name="twitter:description"
+      content="An upcoming biblical RPG with chapter-based exploration, party progression, and tactical battles. Currently in development."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.landex.dev/images/chronicles_of_faith_logo.png"
+    />
+    <meta name="twitter:image:alt" content="Chronicles of Faith game preview" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chronicles of Faith",
-        "operatingSystem": "iOS, Android, macOS",
         "applicationCategory": "GameApplication",
-        "description": "A biblical RPG adventure built with Flutter and Flame featuring chapter-based exploration, story cutscenes, party progression, and tactical battles.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
+        "description": "An in-development biblical RPG built with Flutter and Flame, planned for iOS, Android, and macOS. Features chapter-based exploration, party progression, and tactical battles.",
         "author": {
           "@type": "Organization",
           "name": "Landex Development",
@@ -124,7 +133,7 @@
         flex-shrink: 0;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
       }
-      .game-hero-text h2 {
+      .game-hero-text h1 {
         margin: 0 0 0.4rem 0;
         font-size: 1.9rem;
         color: #5a3f1b;
@@ -171,56 +180,6 @@
       }
       .card ul li {
         margin-bottom: 0.45rem;
-      }
-      .store-buttons {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1rem;
-        margin-top: 1.2rem;
-      }
-      .store-btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.6rem;
-        padding: 0.7rem 1.4rem;
-        border-radius: 10px;
-        font-weight: 600;
-        font-size: 0.95rem;
-        text-decoration: none;
-        transition:
-          opacity 0.2s,
-          transform 0.2s;
-        border: 2px solid transparent;
-      }
-      .store-btn:hover {
-        opacity: 0.85;
-        transform: scale(1.03);
-      }
-      .store-btn.placeholder {
-        background: #fff5df;
-        color: #7c5a29;
-        border-color: #f3e2c0;
-        cursor: not-allowed;
-        font-style: italic;
-      }
-      .store-btn.placeholder:hover {
-        opacity: 1;
-        transform: none;
-      }
-      .store-btn.support {
-        background: #5a3f1b;
-        color: #fff;
-        border-color: #5a3f1b;
-      }
-      .store-btn.badge {
-        padding: 6px 10px;
-        background: none;
-        border: 2px solid #5a3f1b;
-        border-radius: 10px;
-      }
-      .store-btn.badge img {
-        height: 60px;
-        display: block;
       }
       .steps {
         display: flex;
@@ -360,7 +319,7 @@
       </div>
     </header>
 
-    <div class="container">
+    <main class="container">
       <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
 
       <div class="game-hero">
@@ -375,7 +334,7 @@
           class="game-hero-logo"
         />
         <div class="game-hero-text">
-          <h2>Chronicles of Faith</h2>
+          <h1>Chronicles of Faith</h1>
           <p class="tagline">A story-rich biblical RPG adventure</p>
           <div class="badge-row">
             <span class="badge">Biblical RPG</span>
@@ -388,18 +347,14 @@
           <p>
             Journey through scripture-inspired acts, recruit heroes, and battle
             through handcrafted encounters. Chronicles of Faith blends classic
-            RPG flow with biblical storytelling across iOS, Android, and macOS.
+            RPG flow with biblical storytelling. The game is in development,
+            with releases planned for iOS, Android, and macOS.
           </p>
-          <div class="store-buttons">
-            <a href="#" class="store-btn placeholder">iOS - Coming Soon</a>
-            <a href="#" class="store-btn placeholder">Android - Coming Soon</a>
-            <a href="#" class="store-btn placeholder">macOS - Coming Soon</a>
-          </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>Gameplay Flow</h3>
+        <h2>Gameplay Flow</h2>
         <ul class="steps">
           <li class="step">
             <div class="step-number">1</div>
@@ -434,7 +389,7 @@
       </div>
 
       <div class="card">
-        <h3>Preliminary Screens</h3>
+        <h2>Preliminary Screens</h2>
         <div class="screenshots-grid">
           <div
             class="screenshot-slot"
@@ -477,7 +432,7 @@
       </div>
 
       <div class="card">
-        <h3>Planned Highlights</h3>
+        <h2>Planned Highlights</h2>
         <ul>
           <li>
             <strong>Chapter-driven content</strong> with modular acts and story
@@ -496,11 +451,11 @@
             intro video
           </li>
           <li>
-            <strong>Cross-platform support</strong> on iOS, Android, and macOS
+            <strong>Planned platform releases</strong> for iOS, Android, and macOS
           </li>
         </ul>
       </div>
-    </div>
+    </main>
 
     <footer class="footer">
       &copy; 2026 Landex Development ·

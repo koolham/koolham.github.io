@@ -3,32 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bible Blast – Landex Development</title>
+    <title>Bible Blast: Bible Verse Challenge Game | Landex</title>
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="canonical" href="https://www.landex.dev/bible_blast.html" />
     <meta
       name="description"
-      content="Bible Blast is a fast-paced scripture challenge game built with Flutter and Flame. Test your biblical knowledge with dynamic verse puzzles, high score tracking, and offline gameplay. Available on iOS, Android, and macOS."
+      content="Play Bible Blast, a scripture challenge with verse puzzles, offline play, high scores, and gamepad controls. Available for iOS and macOS; Android coming soon."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Bible Blast – Landex Development" />
+    <meta
+      property="og:title"
+      content="Bible Blast: Bible Verse Challenge Game | Landex"
+    />
     <meta
       property="og:description"
-      content="A fast-paced arcade-style scripture challenge game. Test your biblical knowledge with dynamic verse puzzles, offline gameplay, and persistent high score tracking."
+      content="Play Bible Blast, a scripture challenge with verse puzzles, offline play, high scores, and gamepad controls. Available for iOS and macOS; Android coming soon."
     />
     <meta property="og:url" content="https://www.landex.dev/bible_blast.html" />
     <meta
       property="og:image"
       content="https://www.landex.dev/images/bible_blast_logo.png"
     />
+    <meta property="og:image:alt" content="Bible Blast game logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Bible Blast: Bible Verse Challenge Game | Landex"
+    />
+    <meta
+      name="twitter:description"
+      content="Play Bible Blast, a scripture challenge with verse puzzles, offline play, high scores, and gamepad controls. Available for iOS and macOS; Android coming soon."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.landex.dev/images/bible_blast_logo.png"
+    />
+    <meta name="twitter:image:alt" content="Bible Blast game logo" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Bible Blast",
-        "operatingSystem": "iOS, Android, macOS",
+        "operatingSystem": "iOS, macOS",
         "applicationCategory": "GameApplication",
         "description": "A fast-paced arcade-style scripture challenge game built with Flutter and Flame. Features dynamic Bible verse puzzles, offline gameplay, and persistent high score tracking.",
         "offers": {
@@ -40,7 +58,8 @@
           "@type": "Organization",
           "name": "Landex Development",
           "url": "https://www.landex.dev/"
-        }
+        },
+        "sameAs": ["https://apps.apple.com/us/app/bible-blast/id6759405078"]
       }
     </script>
     <!-- Google tag (gtag.js) -->
@@ -115,7 +134,7 @@
         flex-shrink: 0;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
       }
-      .game-hero-text h2 {
+      .game-hero-text h1 {
         margin: 0 0 0.4rem 0;
         font-size: 1.9rem;
         color: #0f2a44;
@@ -375,7 +394,7 @@
       </div>
     </header>
 
-    <div class="container">
+    <main class="container">
       <a href="index.html" class="back-link">← Back to Portfolio</a>
 
       <div class="game-hero">
@@ -388,7 +407,7 @@
           class="game-hero-logo"
         />
         <div class="game-hero-text">
-          <h2>Bible Blast</h2>
+          <h1>Bible Blast</h1>
           <p class="tagline">
             A fast-paced arcade-style scripture challenge game
           </p>
@@ -425,15 +444,13 @@
                 src="images/macos-logo.png"
                 alt="Download on the Mac App Store"
             /></a>
-            <a href="#" class="store-btn placeholder"
-              >🤖 Google Play — Coming Soon</a
-            >
+            <span class="store-btn placeholder">Android release coming soon</span>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>How to Play</h3>
+        <h2>How to Play</h2>
         <ul class="steps">
           <li class="step">
             <div class="step-number">1</div>
@@ -473,7 +490,7 @@
       </div>
 
       <div class="card">
-        <h3>Screenshots</h3>
+        <h2>Screenshots</h2>
         <p style="color: #6b7280; font-size: 0.9rem; margin: 0 0 1rem 0">
           <em>Screenshots from macOS version</em>
         </p>
@@ -513,7 +530,7 @@
       </div>
 
       <div class="card">
-        <h3>Features</h3>
+        <h2>Features</h2>
         <ul>
           <li>
             <strong>Scripture Challenges</strong> — Four challenge types:
@@ -551,7 +568,7 @@
           </li>
         </ul>
       </div>
-    </div>
+    </main>
 
     <footer class="footer">
       © 2026 Landex Development ·
