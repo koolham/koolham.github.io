@@ -97,18 +97,6 @@ h2 {
   font-size: 1.35rem;
 }
 
-.bio ul {
-  margin: 1rem 0 1rem 1.2rem;
-  padding: 0;
-  color: #374151;
-  font-size: 1rem;
-}
-
-.bio ul li {
-  margin-bottom: 0.4rem;
-  list-style: disc inside;
-}
-
 .policy-list {
   margin: 1rem 0;
   padding-left: 1.2rem;
