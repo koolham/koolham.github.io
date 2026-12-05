@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://www.landex.dev/virtual_hamster.html" />
     <meta
       name="description"
-      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play. Android coming soon."
+      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
@@ -37,7 +37,7 @@
     />
     <meta
       name="twitter:description"
-      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play. Android coming soon."
+      content="Virtual Hamster is a free-to-start pixel-art pet game for iOS and macOS. Care for procedural hamsters; a one-time purchase unlocks full play."
     />
     <meta
       name="twitter:image"
@@ -132,16 +132,13 @@
       .hero-support-link:hover {
         opacity: 0.9;
       }
-      .game-hero-logo {
-        width: 180px;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 16px;
-        flex-shrink: 0;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      .game-hero-text {
+        min-width: 0;
+        width: 100%;
       }
       .game-hero-text h1 {
         margin: 0 0 0.4rem 0;
+        padding-right: 100px;
         font-size: 1.9rem;
         color: #5a3f1b;
         font-weight: 700;
@@ -150,12 +147,6 @@
         color: #475569;
         font-size: 1.05rem;
         margin: 0 0 1rem 0;
-      }
-      .badge-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-bottom: 1rem;
       }
       .badge {
         background: #e9d5ff;
@@ -217,21 +208,6 @@
         background: #6d28d9;
         color: #fff;
       }
-      .store-btn.android {
-        background: #9333ea;
-        color: #fff;
-      }
-      .store-btn.placeholder {
-        background: #faf5ff;
-        color: #7c3aed;
-        border-color: #e9d5ff;
-        cursor: not-allowed;
-        font-style: italic;
-      }
-      .store-btn.placeholder:hover {
-        opacity: 1;
-        transform: none;
-      }
       .store-btn.support {
         background: #6d28d9;
         color: #fff;
@@ -244,7 +220,9 @@
         border-radius: 10px;
       }
       .store-btn.badge img {
+        width: 100px;
         height: 60px;
+        object-fit: contain;
         display: block;
       }
       /* How to play */
@@ -377,12 +355,8 @@
           position: static;
           margin-bottom: 0.75rem;
         }
-        .badge-row {
-          justify-content: center;
-        }
-        .game-hero-logo {
-          width: 120px;
-          height: 120px;
+        .game-hero-text h1 {
+          padding-right: 0;
         }
       }
     </style>
@@ -407,25 +381,16 @@
         <a href="support.html?game=Virtual%20Hamster" class="hero-support-link"
           >🛟 Support</a
         >
-        <img
-          src="images/virtual_hamster_logo.png"
-          alt="Virtual Hamster logo"
-          class="game-hero-logo"
-        />
         <div class="game-hero-text">
           <h1>Virtual Hamster</h1>
           <p class="tagline">
             A cozy virtual pet game — care for adorable pixel-art hamsters
           </p>
-          <div class="badge-row">
-            <span class="badge">Gentle Pet Care</span>
-            <span class="badge">Adorable Hamsters</span>
-            <span class="badge">Animated Splash Intro</span>
-            <span class="badge">Cozy Pixel World</span>
-            <span class="badge">Calm Gameplay</span>
-            <span class="badge">Family Friendly</span>
-            <span class="badge">Easy To Pick Up</span>
-          </div>
+          <img
+            src="images/virtual_hamster_header.png"
+            alt=""
+            class="game-feature-banner"
+          />
           <p>
             A relaxing virtual pet experience where you care for hamsters in a
             pixel-art cage. Feed, water, exercise, and clean up after your fuzzy
@@ -451,7 +416,6 @@
                 src="images/macos-logo.png"
                 alt="Download on the Mac App Store"
             /></a>
-            <span class="store-btn placeholder">Android release coming soon</span>
           </div>
         </div>
       </div>
@@ -551,68 +515,32 @@
         <h2>Gameplay Features</h2>
         <ul>
           <li>
-            <strong>Free vs Full Version</strong> — Free includes one hamster
-            with random properties and a 10-minute session limit; full version
-            unlocks unlimited play with two hamsters and full customisation
-            (name, color, personality)
+            <strong>Care for Your Hamsters</strong> — Feed, water, and pet your
+            hamsters while keeping their cage clean
           </li>
           <li>
-            <strong>Real-Time Pet Stats</strong> — Hunger, thirst, energy,
-            stress, sickness, and age change continuously — requires active
-            management
+            <strong>Keep Them Healthy</strong> — Watch their needs, help them
+            rest, and keep them happy as they grow older
           </li>
           <li>
-            <strong>Interactive Gameplay</strong> — Tap to feed, tap to water,
-            drag the food bowl to reposition it, double-tap poop to clean it up,
-            turn lights on/off, and pet hamsters to reduce stress
+            <strong>Earn Points</strong> — Care for your hamsters and keep them
+            healthy for as long as you can
           </li>
           <li>
-            <strong>Animated Splash Intro</strong> — Full-screen branded launch
-            video before entering the menu
+            <strong>Try the Free Version</strong> — Play with one randomly
+            generated hamster for up to 10 minutes per session
           </li>
           <li>
-            <strong>Multiple Animations</strong> — Walking, running, sleeping,
-            stressed, full, starving, and dead states with smooth 2-frame
-            animation cycles
+            <strong>Unlock the Full Version</strong> — Play without a session
+            limit with two hamsters, and choose their names, colors, and personalities
           </li>
           <li>
-            <strong>Pixel-Art Procedural Graphics</strong> — All visuals (cage,
-            hamsters, objects, UI) are drawn procedurally — zero image files,
-            resolution-independent
+            <strong>Pick Up Where You Left Off</strong> — Your hamsters and
+            settings are saved for your next visit
           </li>
           <li>
-            <strong>Persistent Game State</strong> — Hamster data and settings
-            saved locally; resume your game anytime
-          </li>
-          <li>
-            <strong>In-App Purchase</strong> — One-time non-consumable purchase
-            to unlock the full version with offline verification
-          </li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>Highlights</h2>
-        <ul>
-          <li>
-            <strong>Cozy Gameplay</strong> — No time limits, no combat, no
-            violence—just caring for cute virtual pets
-          </li>
-          <li>
-            <strong>Retro Pixel Aesthetic</strong> — Inspired by 80s arcade
-            games, with charming pixel-art hamsters and cage
-          </li>
-          <li>
-            <strong>Landscape Orientation</strong> — Optimized for landscape
-            play on iOS and macOS; Android release coming soon
-          </li>
-          <li>
-            <strong>Offline Play</strong> — Plays offline after purchase
-            verification; works without active internet connection
-          </li>
-          <li>
-            <strong>No External Assets</strong> — Fully self-contained rendering
-            with procedural graphics—fast load, small download size
+            <strong>Play Offline</strong> — Enjoy the game without an internet
+            connection after purchase verification
           </li>
         </ul>
       </div>

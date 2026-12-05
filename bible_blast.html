@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://www.landex.dev/bible_blast.html" />
     <meta
       name="description"
-      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS; Android coming soon."
+      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
@@ -19,7 +19,7 @@
     />
     <meta
       property="og:description"
-      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS; Android coming soon."
+      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS."
     />
     <meta property="og:url" content="https://www.landex.dev/bible_blast.html" />
     <meta
@@ -34,7 +34,7 @@
     />
     <meta
       name="twitter:description"
-      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS; Android coming soon."
+      content="Play Bible Blast, a scripture challenge with verse puzzles, daily challenges, learning recaps, accessible settings, offline play, and gamepad controls. Available for iOS and macOS."
     />
     <meta
       name="twitter:image"
@@ -126,16 +126,13 @@
       .hero-support-link:hover {
         opacity: 0.9;
       }
-      .game-hero-logo {
-        width: 180px;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 16px;
-        flex-shrink: 0;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      .game-hero-text {
+        min-width: 0;
+        width: 100%;
       }
       .game-hero-text h1 {
         margin: 0 0 0.4rem 0;
+        padding-right: 100px;
         font-size: 1.9rem;
         color: #0f2a44;
         font-weight: 700;
@@ -144,12 +141,6 @@
         color: #475569;
         font-size: 1.05rem;
         margin: 0 0 1rem 0;
-      }
-      .badge-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-bottom: 1rem;
       }
       .badge {
         background: #fde68a;
@@ -211,21 +202,6 @@
         background: #0f2a44;
         color: #fff;
       }
-      .store-btn.android {
-        background: #1f6f8b;
-        color: #fff;
-      }
-      .store-btn.placeholder {
-        background: #fff7e8;
-        color: #92400e;
-        border-color: #fde68a;
-        cursor: not-allowed;
-        font-style: italic;
-      }
-      .store-btn.placeholder:hover {
-        opacity: 1;
-        transform: none;
-      }
       .store-btn.support {
         background: #0f2a44;
         color: #fff;
@@ -238,17 +214,19 @@
         border-radius: 10px;
       }
       .store-btn.badge img {
+        width: 100px;
         height: 60px;
+        object-fit: contain;
         display: block;
       }
       /* Screenshots */
       .screenshots-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
         gap: 1rem;
       }
       .screenshot-slot {
-        aspect-ratio: 9 / 16;
+        aspect-ratio: 16 / 10;
         background: linear-gradient(135deg, #fff7e8 0%, #e0f2fe 100%);
         border: 2px dashed #f59e0b;
         border-radius: 12px;
@@ -268,7 +246,7 @@
       .screenshot-slot img {
         width: 100%;
         height: 100%;
-        object-fit: cover;
+        object-fit: contain;
         border-radius: 10px;
         display: block;
         cursor: pointer;
@@ -371,12 +349,8 @@
           position: static;
           margin-bottom: 0.75rem;
         }
-        .badge-row {
-          justify-content: center;
-        }
-        .game-hero-logo {
-          width: 120px;
-          height: 120px;
+        .game-hero-text h1 {
+          padding-right: 0;
         }
       }
     </style>
@@ -401,34 +375,16 @@
         <a href="support.html?game=Bible%20Blast" class="hero-support-link"
           >🛟 Support</a
         >
-        <img
-          src="images/bible_blast_logo.png"
-          alt="Bible Blast logo"
-          class="game-hero-logo"
-        />
         <div class="game-hero-text">
           <h1>Bible Blast</h1>
           <p class="tagline">
             A fast-paced arcade-style scripture challenge game
           </p>
-          <div class="badge-row">
-            <span class="badge">Bible Adventures</span>
-            <span class="badge">Verse Puzzles</span>
-            <span class="badge">Animated Splash Intro</span>
-            <span class="badge">Learn While Playing</span>
-            <span class="badge">Quick Family Sessions</span>
-            <span class="badge">Offline Friendly</span>
-            <span class="badge">Positive Challenge</span>
-            <span class="badge">Easy Controls</span>
-            <span class="badge">Guided Tutorial</span>
-            <span class="badge">Daily Goals</span>
-            <span class="badge">Daily Challenge</span>
-            <span class="badge">Interactive Practice</span>
-            <span class="badge">Learning Recap</span>
-            <span class="badge">Accessibility Options</span>
-            <span class="badge">Responsive Game HUD</span>
-            <span class="badge">Focused Main Menu</span>
-          </div>
+          <img
+            src="images/bible_blast_header.png"
+            alt=""
+            class="game-feature-banner"
+          />
           <p>
             Test your biblical knowledge in dynamic, interactive gameplay
             designed for quick bursts of fun while reinforcing knowledge of
@@ -452,7 +408,6 @@
                 src="images/macos-logo.png"
                 alt="Download on the Mac App Store"
             /></a>
-            <span class="store-btn placeholder">Android release coming soon</span>
           </div>
         </div>
       </div>
@@ -505,29 +460,33 @@
         <div class="screenshots-grid">
           <div
             class="screenshot-slot"
-            onclick="openLightbox('01_bible_stats.png', 'Bible Stats screen')"
+            onclick="openLightbox('bible_blast_1_0_5_menu.png', 'Main menu')"
           >
-            <img src="images/01_bible_stats.png" alt="Bible Stats screen" />
+            <img src="images/bible_blast_1_0_5_menu.png" alt="Main menu" />
           </div>
           <div
             class="screenshot-slot"
-            onclick="
-              openLightbox('02_menu_start_button.png', 'Main Menu screen')
-            "
+            onclick="openLightbox('bible_blast_1_0_5_characters.png', 'Character progression screen')"
           >
-            <img src="images/02_menu_start_button.png" alt="Main Menu screen" />
+            <img src="images/bible_blast_1_0_5_characters.png" alt="Character progression screen" />
           </div>
           <div
             class="screenshot-slot"
-            onclick="openLightbox('03_gameplay.png', 'Gameplay screen')"
+            onclick="openLightbox('bible_blast_1_0_5_stats.png', 'Bible Stats screen')"
           >
-            <img src="images/03_gameplay.png" alt="Gameplay screen" />
+            <img src="images/bible_blast_1_0_5_stats.png" alt="Bible Stats screen" />
           </div>
           <div
             class="screenshot-slot"
-            onclick="openLightbox('04_ingame_settings.png', 'Settings screen')"
+            onclick="openLightbox('bible_blast_1_0_5_gameplay.png', 'Gameplay screen')"
           >
-            <img src="images/04_ingame_settings.png" alt="Settings screen" />
+            <img src="images/bible_blast_1_0_5_gameplay.png" alt="Gameplay screen" />
+          </div>
+          <div
+            class="screenshot-slot"
+            onclick="openLightbox('bible_blast_1_0_5_settings.png', 'Game settings screen')"
+          >
+            <img src="images/bible_blast_1_0_5_settings.png" alt="Game settings screen" />
           </div>
         </div>
       </div>
@@ -541,78 +500,36 @@
         <h2>Features</h2>
         <ul>
           <li>
-            <strong>Scripture Challenges</strong> — Four challenge types:
-            fill-in-the-blank, theme identification, Old vs. New Testament, and
-            verse address
+            <strong>Scripture Challenges</strong> — Fill in the blank, identify
+            themes and testaments, and match verse addresses
           </li>
           <li>
-            <strong>Responsive Arcade UI</strong> — Gold-framed HUD and overlays
-            with pixel-art Bible and scroll emblems, arranged for phones,
-            tablets, and desktop
+            <strong>Daily Play</strong> — Work toward daily goals and take on
+            a shared daily challenge
           </li>
           <li>
-            <strong>Readable Tile Focus</strong> — Activate a tile to move to it
-            and reveal its magnified, single-line text; the preview clears when
-            navigating away
+            <strong>Unlock Characters</strong> — Complete challenges to unlock
+            biblical characters and follow your progress
           </li>
           <li>
-            <strong>Guided Tutorial</strong> — A skippable walkthrough on first
-            launch, available to replay from the menu with interactive practice
+            <strong>Learn as You Play</strong> — Try the guided tutorial and
+            practice, then review missed answers and scripture context after a run
           </li>
           <li>
-            <strong>Learning Recap</strong> — Review missed choices, correct
-            tiles, and scripture context after a run
+            <strong>Beat Your Best</strong> — Build your score and aim for a
+            new high score
           </li>
           <li>
-            <strong>Daily Goals</strong> — Rotating offline objectives with
-            progress saved on-device
+            <strong>Make It Your Own</strong> — Choose backgrounds, cursor
+            effects, and tile animations
           </li>
           <li>
-            <strong>Daily Challenge</strong> — A shared date-seeded Medium run
-            with a copyable result
+            <strong>Play Comfortably</strong> — Adjust tile outlines and text
+            size, reduce motion, and choose Standard, Large, or no tile zoom
           </li>
           <li>
-            <strong>Focused Main Menu</strong> — A gold pixel-art title and matching
-            arcade typography, with quick access to regular or daily runs and
-            secondary options for character selection, challenge controls, stats,
-            and help
-          </li>
-          <li>
-            <strong>Unlock Progress</strong> — See the next character unlock
-            requirement and progress across each path, with matching arcade typography
-          </li>
-          <li>
-            <strong>Accessible Settings</strong> — Reduce motion and enlarge
-            in-game HUD text; menus respect device text scaling
-          </li>
-          <li>
-            <strong>High Score Tracking</strong> — Persistent local leaderboard
-            stored on-device with Hive
-          </li>
-          <li>
-            <strong>Animated Splash Intro</strong> — Full-screen launch video
-            before entering the main menu
-          </li>
-          <li>
-            <strong>Retro Audio</strong> — 8-bit style sound effects and
-            background music with independent volume controls
-          </li>
-          <li>
-            <strong>Visual Customisation</strong> — Multiple background styles,
-            cursor effects, and tile entrance animations
-          </li>
-          <li>
-            <strong>Flexible Orientation</strong> — Landscape (default),
-            portrait, or both
-          </li>
-          <li>
-            <strong>Offline Play</strong> — Complete experience with no network
-            dependency
-          </li>
-          <li>
-            <strong>Game Controller Support</strong> — Full hardware gamepad
-            support on iOS, Android, and macOS. D-pad or left stick moves the
-            cursor; A blasts the tile; B or Start pauses and goes back.
+            <strong>Play Your Way</strong> — Play offline with touch, keyboard,
+            or a game controller
           </li>
         </ul>
       </div>

@@ -12,7 +12,7 @@
     />
     <meta
       name="description"
-      content="Chronicles of Faith is an upcoming biblical RPG with story chapters, party progression, exploration, and tactical battles. In development for iOS, Android, and macOS."
+      content="Chronicles of Faith is an upcoming biblical RPG with story chapters, party progression, exploration, and tactical battles. In development for iOS and macOS."
     />
     <meta name="author" content="Ian Lander" />
     <meta property="og:type" content="website" />
@@ -30,9 +30,9 @@
     />
     <meta
       property="og:image"
-      content="https://www.landex.dev/images/chronicles_of_faith_logo.png"
+      content="https://www.landex.dev/images/chronicles_of_faith_header.png"
     />
-    <meta property="og:image:alt" content="Chronicles of Faith game preview" />
+    <meta property="og:image:alt" content="Chronicles of Faith artwork showing travelers approaching an ancient city" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -44,16 +44,17 @@
     />
     <meta
       name="twitter:image"
-      content="https://www.landex.dev/images/chronicles_of_faith_logo.png"
+      content="https://www.landex.dev/images/chronicles_of_faith_header.png"
     />
-    <meta name="twitter:image:alt" content="Chronicles of Faith game preview" />
+    <meta name="twitter:image:alt" content="Chronicles of Faith artwork showing travelers approaching an ancient city" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chronicles of Faith",
+        "image": "https://www.landex.dev/images/chronicles_of_faith_header.png",
         "applicationCategory": "GameApplication",
-        "description": "An in-development biblical RPG built with Flutter and Flame, planned for iOS, Android, and macOS. Features chapter-based exploration, party progression, and tactical battles.",
+        "description": "An in-development biblical RPG built with Flutter and Flame, planned for iOS and macOS. Features chapter-based exploration, party progression, and tactical battles.",
         "author": {
           "@type": "Organization",
           "name": "Landex Development",
@@ -125,16 +126,13 @@
       .hero-support-link:hover {
         opacity: 0.9;
       }
-      .game-hero-logo {
-        width: 180px;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 16px;
-        flex-shrink: 0;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      .game-hero-text {
+        min-width: 0;
+        width: 100%;
       }
       .game-hero-text h1 {
         margin: 0 0 0.4rem 0;
+        padding-right: 100px;
         font-size: 1.9rem;
         color: #5a3f1b;
         font-weight: 700;
@@ -143,20 +141,6 @@
         color: #475569;
         font-size: 1.05rem;
         margin: 0 0 1rem 0;
-      }
-      .badge-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-bottom: 1rem;
-      }
-      .badge {
-        background: #ead9b6;
-        color: #5a3f1b;
-        border-radius: 999px;
-        padding: 0.25rem 0.85rem;
-        font-size: 0.82rem;
-        font-weight: 600;
       }
       .card {
         background: #fffaf0;
@@ -296,12 +280,8 @@
           position: static;
           margin-bottom: 0.75rem;
         }
-        .badge-row {
-          justify-content: center;
-        }
-        .game-hero-logo {
-          width: 120px;
-          height: 120px;
+        .game-hero-text h1 {
+          padding-right: 0;
         }
       }
     </style>
@@ -328,27 +308,19 @@
           class="hero-support-link"
           >Support</a
         >
-        <img
-          src="images/chronicles_of_faith_logo.png"
-          alt="Chronicles of Faith preview"
-          class="game-hero-logo"
-        />
         <div class="game-hero-text">
           <h1>Chronicles of Faith</h1>
           <p class="tagline">A story-rich biblical RPG adventure</p>
-          <div class="badge-row">
-            <span class="badge">Biblical RPG</span>
-            <span class="badge">Story Chapters</span>
-            <span class="badge">Animated Splash Intro</span>
-            <span class="badge">Party Progression</span>
-            <span class="badge">Tactical Battles</span>
-            <span class="badge">Overworld Exploration</span>
-          </div>
+          <img
+            src="images/chronicles_of_faith_header.png"
+            alt=""
+            class="game-feature-banner"
+          />
           <p>
             Journey through scripture-inspired acts, recruit heroes, and battle
             through handcrafted encounters. Chronicles of Faith blends classic
             RPG flow with biblical storytelling. The game is in development,
-            with releases planned for iOS, Android, and macOS.
+            with releases planned for iOS and macOS.
           </p>
         </div>
       </div>
@@ -435,23 +407,20 @@
         <h2>Planned Highlights</h2>
         <ul>
           <li>
-            <strong>Chapter-driven content</strong> with modular acts and story
-            progression
+            <strong>Journey Through Scripture</strong> — Follow a story across
+            chapters and acts inspired by the Bible
           </li>
           <li>
-            <strong>Tactical battle loop</strong> with party, inventory, and
-            progression systems
+            <strong>Explore the World</strong> — Travel through maps, discover
+            events, and experience story cutscenes
           </li>
           <li>
-            <strong>Data-driven world design</strong> for chapters, enemies,
-            loot, and cutscenes
+            <strong>Fight Tactical Battles</strong> — Manage your party and
+            resources to overcome encounters
           </li>
           <li>
-            <strong>Launch polish</strong> with a full-screen branded splash
-            intro video
-          </li>
-          <li>
-            <strong>Planned platform releases</strong> for iOS, Android, and macOS
+            <strong>Grow Your Party</strong> — Recruit heroes and equip them
+            as you progress
           </li>
         </ul>
       </div>
