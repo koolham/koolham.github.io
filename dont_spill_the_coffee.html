@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Don't Spill the Coffee: Physics-Based Driving Game | Landex</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="canonical" href="https://www.landex.dev/dont_spill_the_coffee.html" />
+    <meta
+      name="description"
+      content="Play Don't Spill the Coffee, a physics-based driving game where you balance coffee while navigating roads with obstacles and traffic. Available for iOS."
+    />
+    <meta name="author" content="Ian Lander" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Don't Spill the Coffee: Physics-Based Driving Game | Landex"
+    />
+    <meta
+      property="og:description"
+      content="Play Don't Spill the Coffee, a physics-based driving game where you balance coffee while navigating roads with obstacles and traffic. Available for iOS."
+    />
+    <meta property="og:url" content="https://www.landex.dev/dont_spill_the_coffee.html" />
+    <meta
+      property="og:image"
+      content="https://www.landex.dev/images/dont_spill_the_coffee_icon.png"
+    />
+    <meta property="og:image:alt" content="Don't Spill the Coffee game icon" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Don't Spill the Coffee: Physics-Based Driving Game | Landex"
+    />
+    <meta
+      name="twitter:description"
+      content="Play Don't Spill the Coffee, a physics-based driving game where you balance coffee while navigating roads with obstacles and traffic. Available for iOS."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.landex.dev/images/dont_spill_the_coffee_icon.png"
+    />
+    <meta name="twitter:image:alt" content="Don't Spill the Coffee game icon" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Don't Spill the Coffee",
+        "operatingSystem": "iOS",
+        "applicationCategory": "GameApplication",
+        "description": "A physics-based driving game where players balance a cup of coffee while navigating winding roads, avoiding obstacles, and dealing with traffic. Features realistic coffee physics, multiple difficulty levels, and daily challenges.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Landex Development",
+          "url": "https://www.landex.dev/"
+        }
+      }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-WFX8SGC0R9"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-WFX8SGC0R9");
+    </script>
+    <style>
+      .coffee-page {
+        background: radial-gradient(
+          circle at top,
+          #d4a574 0%,
+          #f8fafc 38%,
+          #e8dcc4 100%
+        );
+        color: #1f2937;
+      }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: #8b5a2b;
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+      .back-link:hover {
+        text-decoration: underline;
+      }
+      .game-hero {
+        background: #fffaf5;
+        border-radius: 12px;
+        box-shadow: 0 10px 22px rgba(139, 90, 43, 0.12);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        display: flex;
+        gap: 2rem;
+        align-items: flex-start;
+        border: 1px solid #d4a574;
+        position: relative;
+      }
+      .hero-support-link {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.45rem 0.8rem;
+        border-radius: 999px;
+        background: #5c3a1e;
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.82rem;
+        font-weight: 600;
+      }
+      .hero-support-link:hover {
+        opacity: 0.9;
+      }
+      .game-hero-text {
+        min-width: 0;
+        width: 100%;
+      }
+      .game-hero-text h1 {
+        margin: 0 0 0.4rem 0;
+        padding-right: 100px;
+        font-size: 1.9rem;
+        color: #5c3a1e;
+        font-weight: 700;
+      }
+      .game-hero-text .tagline {
+        color: #6b5d4f;
+        font-size: 1.05rem;
+        margin: 0 0 1rem 0;
+      }
+      .badge {
+        background: #d4a574;
+        color: #5c3a1e;
+        border-radius: 999px;
+        padding: 0.25rem 0.85rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        display: inline-block;
+        margin-bottom: 0.75rem;
+      }
+      .store-buttons {
+        display: flex;
+        gap: 0.75rem;
+        margin: 1.5rem 0;
+        flex-wrap: wrap;
+      }
+      .store-btn img {
+        height: 45px;
+        width: auto;
+        display: block;
+      }
+      .card {
+        background: #fffaf5;
+        border-radius: 12px;
+        box-shadow: 0 10px 22px rgba(139, 90, 43, 0.12);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        border: 1px solid #e8dcc4;
+      }
+      .card h2 {
+        color: #5c3a1e;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 1rem 0;
+      }
+      .card p {
+        color: #4b5563;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+      }
+      .feature-item {
+        background: #fff;
+        padding: 1.25rem;
+        border-radius: 8px;
+        border: 1px solid #e8dcc4;
+      }
+      .feature-item h3 {
+        color: #8b5a2b;
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+      }
+      .feature-item p {
+        color: #6b7280;
+        font-size: 0.95rem;
+        margin: 0;
+        line-height: 1.5;
+      }
+      .screenshots-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+      .screenshot-slot {
+        position: relative;
+        aspect-ratio: 9/16;
+        border-radius: 8px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 0.2s;
+        border: 1px solid #e8dcc4;
+      }
+      .screenshot-slot:hover {
+        transform: scale(1.05);
+      }
+      .screenshot-slot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .lightbox-modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      }
+      .lightbox-modal.active {
+        display: flex;
+      }
+      .lightbox-modal img {
+        max-width: 90%;
+        max-height: 90%;
+        object-fit: contain;
+      }
+      .close-btn {
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+        background: #fff;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .game-feature-banner {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin: 1rem 0;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .step {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        align-items: flex-start;
+      }
+      .step-number {
+        background: #8b5a2b;
+        color: #fff;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+      .step-text strong {
+        color: #5c3a1e;
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+      .step-text {
+        color: #4b5563;
+        line-height: 1.6;
+      }
+      @media (max-width: 768px) {
+        .game-hero {
+          flex-direction: column;
+        }
+        .game-hero-text h1 {
+          padding-right: 0;
+        }
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body class="coffee-page">
+    <header>
+      <div class="header-inner">
+        <div class="header-flex">
+          <img
+            src="header-banner.png"
+            alt="Landex Development Logo"
+            class="site-logo"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+      <div class="game-hero">
+        <a href="support.html?game=Don%27t%20Spill%20the%20Coffee" class="hero-support-link"
+          >🛟 Support</a
+        >
+        <div class="game-hero-text">
+          <h1>Don't Spill the Coffee</h1>
+          <p class="tagline">
+            A physics-based driving game where balance is everything
+          </p>
+          <span class="badge">Coming Soon</span>
+          <img
+            src="images/dont_spill_the_coffee_header.png"
+            alt=""
+            class="game-feature-banner"
+          />
+          <p>
+            Navigate winding roads while carefully balancing a cup of coffee. 
+            Avoid obstacles, deal with traffic, and don't spill a drop in this 
+            engaging physics-based challenge.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>How to Play</h2>
+        <ul class="steps">
+          <li class="step">
+            <div class="step-number">1</div>
+            <div class="step-text">
+              <strong>Steer carefully</strong>
+              Use your device's tilt controls or touch controls to navigate 
+              winding roads. Every movement affects your coffee's balance.
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-number">2</div>
+            <div class="step-text">
+              <strong>Maintain balance</strong>
+              Watch your coffee level as you drive. Sharp turns, bumps, and 
+              sudden stops will cause splashes.
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-number">3</div>
+            <div class="step-text">
+              <strong>Avoid obstacles</strong>
+              Navigate around cones, potholes, and other hazards on the road 
+              while keeping your coffee steady.
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-number">4</div>
+            <div class="step-text">
+              <strong>Complete the course</strong>
+              Reach the finish line with as much coffee as possible. The more 
+              you have left, the higher your score!
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Features</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <h3>☕ Realistic Physics</h3>
+            <p>Advanced coffee simulation with realistic liquid physics and splashing effects.</p>
+          </div>
+          <div class="feature-item">
+            <h3>🛣️ Multiple Courses</h3>
+            <p>Navigate through diverse road environments with unique challenges and obstacles.</p>
+          </div>
+          <div class="feature-item">
+            <h3>📈 Difficulty Levels</h3>
+            <p>Progress from easy to expert as roads get narrower and obstacles more frequent.</p>
+          </div>
+          <div class="feature-item">
+            <h3>🎯 Daily Challenges</h3>
+            <p>New daily courses to keep the challenge fresh and test your skills.</p>
+          </div>
+          <div class="feature-item">
+            <h3>🏆 Score Tracking</h3>
+            <p>Compete for the highest scores and try to beat your personal best.</p>
+          </div>
+          <div class="feature-item">
+            <h3>🎨 Customization</h3>
+            <p>Choose from different coffee types and unlock custom cup designs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Screenshots</h2>
+        <p style="color: #6b7280; font-size: 0.9rem; margin: 0 0 1rem 0">
+          <em>Screenshots from iOS version</em>
+        </p>
+        <div class="screenshots-grid">
+          <div
+            class="screenshot-slot"
+            onclick="openLightbox('01_menu.png', 'Main menu')"
+          >
+            <img src="images/01_menu.png" alt="Main menu" />
+          </div>
+          <div
+            class="screenshot-slot"
+            onclick="openLightbox('05_gameplay_start.png', 'Gameplay start')"
+          >
+            <img src="images/05_gameplay_start.png" alt="Gameplay start" />
+          </div>
+          <div
+            class="screenshot-slot"
+            onclick="openLightbox('06_gameplay_in_car.png', 'In-car view')"
+          >
+            <img src="images/06_gameplay_in_car.png" alt="In-car view" />
+          </div>
+          <div
+            class="screenshot-slot"
+            onclick="openLightbox('07_gameplay_action.png', 'Action gameplay')"
+          >
+            <img src="images/07_gameplay_action.png" alt="Action gameplay" />
+          </div>
+        </div>
+      </div>
+
+      <div class="lightbox-modal" id="lightbox">
+        <button class="close-btn" onclick="closeLightbox()">✕</button>
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+
+      <div class="card">
+        <h2>About the Game</h2>
+        <p>
+          Don't Spill the Coffee combines the thrill of driving with the tension 
+          of maintaining balance. Built with Swift and SceneKit, the game features 
+          realistic coffee physics that respond to every turn, brake, and bump.
+        </p>
+        <p>
+          Whether you're a casual player looking for a relaxing drive or a 
+          competitive gamer chasing high scores, there's a challenge for everyone. 
+          Master the art of smooth driving and keep your coffee full from start 
+          to finish.
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      © 2026 Landex Development ·
+      <a href="privacy_policy.html">Privacy Policy</a> ·
+      <a href="support.html">Support</a>
+    </footer>
+
+    <script>
+      function openLightbox(filename, alt) {
+        const modal = document.getElementById('lightbox');
+        const img = document.getElementById('lightbox-img');
+        img.src = 'images/' + filename;
+        img.alt = alt;
+        modal.classList.add('active');
+      }
+
+      function closeLightbox() {
+        const modal = document.getElementById('lightbox');
+        modal.classList.remove('active');
+      }
+
+      // Close lightbox when clicking outside the image
+      document.getElementById('lightbox').addEventListener('click', function(e) {
+        if (e.target === this) {
+          closeLightbox();
+        }
+      });
+
+      // Close lightbox with Escape key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          closeLightbox();
+        }
+      });
+    </script>
+  </body>
+</html>
